@@ -22,10 +22,10 @@ jobs:
 
       - name: Prepare for neocities deployment
         run: |
-          mkdir ./neo
-          mv mathjax neo
-          mv fonts neo
-          mv highlight neo
+          mkdir -p ./neo/assets
+          mv mathjax ./neo/assets
+          mv fonts ./neo/assets
+          mv highlight ./neo/assets
 
       - name: Deploy to neocities
         uses: bcomnes/deploy-to-neocities@v3
