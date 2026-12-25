@@ -23,7 +23,9 @@ jobs:
       - name: Prepare for neocities deployment
         run: |
           mkdir ./neo
-          mv ./index.html ./neo/index.html
+          mv mathjax neo
+          mv fonts neo
+          mv highlight neo
 
       - name: Deploy to neocities
         uses: bcomnes/deploy-to-neocities@v3
